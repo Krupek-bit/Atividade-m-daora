@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>To-do List</title>
+  <style>
+    .concluido {
+      text-decoration: line-through;
+      color: gray;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <input type="text" id="entrada" placeholder="Digite uma tarefa">
+  <button onclick="adicionarItem()">Adicionar</button>
+
+  <ul id="lista"></ul>
+  <h1>Ao clicar no Item adicionado, ele será marcado como concluido(Riscado)!</h1>
+
+    <script src="../js/atividade5.js"></script>
+</body>
+</html>
